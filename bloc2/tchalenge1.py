@@ -29,3 +29,29 @@ if nbr%2 == 0 :
     print("un nobre cest un pair")
 else :
     print("inpair")
+
+
+nombre = int(input('nombre :'))
+if nombre == 0:
+    print('zero')
+elif nombre % 2 == 0:
+    print('pair')
+else:
+    print('impair')
+
+note = 16
+
+if note >= 10:
+    print('passable')
+
+if note >= 14:
+    print('bien')
+    
+
+
+note = int(input('note :'))
+
+if 0 <= note <=20 :
+    print('entre 0 et 20')
+elif note < 0 or note > 20:
+    print('invalid')
